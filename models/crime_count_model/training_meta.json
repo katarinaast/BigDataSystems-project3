@@ -1,0 +1,40 @@
+{
+  "run_started_utc": "2026-01-10T16:06:36.238151Z",
+  "run_finished_utc": "2026-01-10T16:18:03.089605Z",
+  "input_path": "/data/crimes_1gb.csv",
+  "model_out": "/models/crime_count_model",
+  "algo": "gbt",
+  "grid": "small",
+  "window": "1 hour",
+  "slide": "1 hour",
+  "horizon_steps": 1,
+  "top_n_types": 5,
+  "top_types": [
+    "THEFT",
+    "BATTERY",
+    "CRIMINAL DAMAGE",
+    "NARCOTICS",
+    "ASSAULT"
+  ],
+  "features": [
+    "crime_count",
+    "arrest_rate",
+    "domestic_rate",
+    "hour",
+    "day_of_week",
+    "cnt_type_THEFT",
+    "cnt_type_BATTERY",
+    "cnt_type_CRIMINAL_DAMAGE",
+    "cnt_type_NARCOTICS",
+    "cnt_type_ASSAULT",
+    "district_ohe"
+  ],
+  "train_fraction": 0.8,
+  "cv_folds": 3,
+  "cv_parallelism": 2,
+  "cv_avg_metrics": [
+    1.6710224506476903,
+    1.6523810076493426
+  ],
+  "test_rmse": 1.6440623731574622
+}
