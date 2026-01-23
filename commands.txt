@@ -1,0 +1,2 @@
+docker-compose --profile train up --build spark-train
+docker-compose up --build 
